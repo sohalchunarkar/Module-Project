@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+
+body {
+    background-color: #1a1a1c;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    padding: 30px;
+}
+
+.header {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    flex-grow: 1;
+    background-color: transparent;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 14px 20px;
+    font-size: 15px;
+    border-radius: 2px;
+    outline: none;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+#searchInput::placeholder {
+    color: #a0a0a0;
+}
+
+#searchInput:focus {
+    border-color: #666;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1);
+}
+
+button {
+    background-color: transparent;
+    border: 1px solid #444;
+    color: #e0e0e0;
+    padding: 14px 24px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+    color: #1a1a1c;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+tr {
+    border-bottom: 1px solid #333;
+    transition: background-color 0.2s;
+}
+
+tr:hover {
+    background-color: #242426;
+}
+
+td {
+    padding: 18px 10px;
+    vertical-align: middle;
+    color: #fff;
+    font-size: 15px;
+    text-align: left;
+}
+
+/* 1st col: Name & Image */
+td:nth-child(1) {
+    width: 250px;
+}
+
+.coin-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.coin-name-cell img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+.coin-name {
+    font-weight: 500;
+}
+
+/* 2nd col: Symbol */
+.coin-symbol {
+    text-transform: uppercase;
+    color: #a0a0a0;
+}
+
+/* 3rd col: Price */
+td:nth-child(3) {
+    text-align: right;
+}
+
+/* 4th col: Volume */
+td:nth-child(4) {
+    text-align: right;
+}
+
+/* 5th col: Percentage */
+td:nth-child(5) {
+    text-align: right;
+    font-weight: 500;
+}
+
+.positive {
+    color: #58d87e; /* Green matching the UI */
+}
+
+.negative {
+    color: #ea3943; /* Red */
+}
+
+/* 6th col: Market Cap */
+td:nth-child(6) {
+    text-align: right;
+    color: #e0e0e0;
+}
